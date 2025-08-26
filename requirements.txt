@@ -5,7 +5,9 @@ PyNaCl
 aiohttp
 fastapi
 uvicorn
+gunicorn
 pyairtable
 yt-dlp
 requests
 flask
+
