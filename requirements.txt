@@ -1,0 +1,11 @@
+discord.py
+discord.py[voice]
+python-dotenv
+PyNaCl
+aiohttp
+fastapi
+uvicorn
+pyairtable
+yt-dlp
+requests
+flask
